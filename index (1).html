@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="DELTA ASSOCIATION؛ خدمات تبلیغات، طراحی و امکانات گیم متنی">
+  <title>DELTA ASSOCIATION | مجموعه دلتا</title>
+  <style>
+    :root{
+      --bg:#08090b; --panel:#111317; --panel2:#171a1f; --gold:#d8b45a;
+      --gold2:#f0d58c; --text:#f4f1e8; --muted:#a9a69e; --line:rgba(216,180,90,.2);
+      --shadow:0 18px 50px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;background:
+      radial-gradient(ellipse at 85% 0%,rgba(216,180,90,.11),transparent 34%),
+      radial-gradient(ellipse at 0% 40%,rgba(216,180,90,.055),transparent 30%),var(--bg);
+      color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.9
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,92%);margin:auto}
+    .topbar{position:sticky;top:0;z-index:10;background:rgba(8,9,11,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:74px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:1px}
+    .delta-mark{display:grid;place-items:center;width:42px;height:42px;border:1px solid var(--gold);border-radius:13px;color:var(--gold);font-size:25px;font-weight:900;box-shadow:0 0 24px rgba(216,180,90,.12)}
+    .brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px;line-height:1.2}
+    .links{display:flex;gap:22px;align-items:center;color:#d4d0c6;font-size:13px}
+    .links a:hover{color:var(--gold2)}
+    .menu-btn{display:none;background:transparent;color:var(--gold);border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-size:20px}
+    .hero{padding:90px 0 72px;text-align:center;position:relative;overflow:hidden}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--gold2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:12px;background:rgba(216,180,90,.06)}
+    .hero h1{font-size:clamp(34px,7vw,68px);line-height:1.25;margin:22px 0 12px;letter-spacing:2px}
+    .hero h1 span{color:var(--gold)}
+    .hero p{max-width:680px;margin:0 auto;color:var(--muted);font-size:15px}
+    .hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:12px;font-weight:700;font-size:13px;border:1px solid var(--gold);transition:.2s}
+    .btn.primary{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#17130a}
+    .btn.ghost{color:var(--gold2);background:rgba(216,180,90,.05)}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(216,180,90,.12)}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:700px;margin:46px auto 0}
+    .stat{background:rgba(255,255,255,.025);border:1px solid var(--line);padding:14px;border-radius:15px}
+    .stat strong{display:block;color:var(--gold2);font-size:20px}
+    .stat span{color:var(--muted);font-size:11px}
+    section{padding:48px 0}
+    .section-head{text-align:center;margin-bottom:28px}
+    .section-head .kicker{color:var(--gold);font-size:11px;letter-spacing:2px;font-weight:bold}
+    .section-head h2{margin:4px 0 5px;font-size:clamp(25px,4vw,36px)}
+    .section-head p{margin:0;color:var(--muted);font-size:13px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .card{background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.015));border:1px solid var(--line);border-radius:18px;padding:21px;box-shadow:var(--shadow)}
+    .card h3{margin:0 0 10px;font-size:17px;color:var(--gold2)}
+    .card p{margin:0;color:var(--muted);font-size:13px}
+    .price{font-size:23px;font-weight:900;color:var(--gold2);margin:13px 0 8px}
+    .price small{font-size:11px;color:var(--muted);font-weight:400}
+    .tag{display:inline-block;font-size:10px;color:var(--gold2);border:1px solid var(--line);border-radius:30px;padding:2px 9px;margin-bottom:9px}
+    .card ul{padding-right:18px;margin:12px 0 0;color:#d0ccc2;font-size:12px}
+    .card li{margin:5px 0}
+    .wide-card{grid-column:span 3}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+    .notice{border-right:3px solid var(--gold);background:rgba(216,180,90,.07);padding:14px 17px;border-radius:12px;color:#ded8c9;font-size:12px;margin-top:18px}
+    .steps{counter-reset:step;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .step{counter-increment:step;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:15px 48px 15px 14px;position:relative;color:#d6d1c7;font-size:13px}
+    .step:before{content:counter(step, persian);position:absolute;right:14px;top:13px;color:var(--gold);font-weight:900;font-size:18px}
+    .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+    .contact{background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:15px}
+    .contact b{display:block;color:var(--gold2);margin-bottom:5px}
+    .contact span{color:var(--muted);font-size:12px;display:block;direction:ltr;text-align:right;overflow-wrap:anywhere}
+    .contact a{color:var(--gold2);font-size:12px}
+    .contact a:hover{text-decoration:underline}
+    .footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:11px;text-align:center}
+    .footer strong{color:var(--gold2)}
+    @media(max-width:760px){
+      .links{display:none;position:absolute;top:74px;right:0;left:0;background:#101114;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}
+      .links.open{display:flex}.menu-btn{display:block}
+      .hero{padding:65px 0 45px}.grid{grid-template-columns:1fr}.wide-card{grid-column:auto}
+      .two-col,.contact-grid{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:10px 5px}
+      .stat strong{font-size:17px}.stat span{font-size:10px}.steps{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#home">
+      <span class="delta-mark">Δ</span>
+      <span>DELTA ASSOCIATION<small>TEXT GAME COMMUNITY</small></span>
+    </a>
+    <button class="menu-btn" aria-label="باز کردن منو" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+    <nav class="links">
+      <a href="#services">خدمات</a><a href="#ads">تبلیغات</a><a href="#design">طراحی</a>
+      <a href="#membership">عضویت</a><a href="#contact">ارتباط با ما</a>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+  <div class="hero">
+    <div class="wrap">
+      <span class="eyebrow">♛ مجموعه بزرگ دلتا ♛</span>
+      <h1>قدرتِ بازی متنی،<br><span>با DELTA</span></h1>
+      <p>مجموعه‌ای برای رشد کانال‌ها و انجمن‌های گیم متنی؛ از تبلیغات و طراحی تا فهرست تجهیزات و خدمات اختصاصی.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#services">مشاهده خدمات و قیمت‌ها</a>
+        <a class="btn ghost" href="#contact">ثبت سفارش</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>تبلیغات</strong><span>معرفی و جذب بازیکن</span></div>
+        <div class="stat"><strong>طراحی</strong><span>بنر، پروفایل و نقشه</span></div>
+        <div class="stat"><strong>امکانات</strong><span>تجهیزات و فهرست‌ها</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">DELTA MARKET</div><h2>خدمات و فروشگاه</h2><p>قیمت‌ها به تومان هستند؛ T یعنی هزار تومان.</p></div>
+      <div class="grid">
+        <article class="card" id="ads">
+          <span class="tag">تبلیغات</span><h3>پکیج تبلیغاتی ۱</h3><div class="price">۵۰ هزار <small>تومان</small></div>
+          <ul><li>۹۰۰ سکه</li><li>فوروارد در ۴۰ کانال و گروه</li><li>جذب حداقل ۸ پلیر (طبق پکیج)</li></ul>
+        </article>
+        <article class="card">
+          <span class="tag">تبلیغات</span><h3>پکیج تبلیغاتی ۲</h3><div class="price">۸۵ هزار <small>تومان</small></div>
+          <ul><li>۱۶۰۰ سکه</li><li>فوروارد در ۶۵ کانال و گروه</li><li>جذب حداقل ۱۵ پلیر (طبق پکیج)</li></ul>
+        </article>
+        <article class="card">
+          <span class="tag">پیشنهاد ویژه</span><h3>سوپر فوروارد</h3><div class="price">۲۰۰ هزار <small>تومان</small></div>
+          <ul><li>۲۰۰۰ سکه</li><li>فوروارد در تمام کانال‌ها، گروه‌ها و پیام‌های خصوصی مجموعه</li><li>جذب حداقل ۴۵ پلیر (طبق پکیج)</li></ul>
+        </article>
+
+        <article class="card">
+          <span class="tag">لیست تجهیزات کشورها</span><h3>پکیج اول</h3><div class="price">۵ هزار <small>تومان / هر لیست</small></div>
+          <p>تجهیزات در قالب فهرست دو‌بخشی.</p><ul><li>خرید تمام دارایی‌ها (بیش از ۴۰ مورد) در یک کانال: ۱۵۰ هزار تومان</li></ul>
+        </article>
+        <article class="card">
+          <span class="tag">لیست تجهیزات کشورها</span><h3>پکیج دوم</h3><div class="price">۷ هزار <small>تومان / هر لیست</small></div>
+          <p>نسخه به‌روز با دو بخش تجهیزات، یک بخش اطلاعات و یک بخش جنگ.</p><ul><li>تمام دارایی‌های موجود (بیش از ۳۵ مورد): ۱۶۰ هزار تومان</li></ul>
+        </article>
+        <article class="card">
+          <span class="tag">سفارشی‌سازی</span><h3>پکیج سوم</h3><div class="price">۱۰ هزار <small>تومان / هر بخش</small></div>
+          <p>فهرست چندبخشی تجهیزات، مطابق سلیقه و نیاز شما.</p><ul><li>با خرید بیش از ۱۰ بخش، ۵ بخش هدیه بگیرید.</li></ul>
+        </article>
+
+        <article class="card" id="design">
+          <span class="tag">طراحی</span><h3>طراحی بنر</h3><div class="price">۲۰ / ۴۵ هزار <small>تومان</small></div><p>طرح معمولی: ۲۰ هزار تومان<br>طرح آتشی: ۴۵ هزار تومان</p>
+        </article>
+        <article class="card">
+          <span class="tag">طراحی</span><h3>طراحی پروفایل</h3><div class="price">۱۰ / ۳۵ هزار <small>تومان</small></div><p>طرح معمولی: ۱۰ هزار تومان<br>طرح آتشی: ۳۵ هزار تومان</p>
+        </article>
+        <article class="card">
+          <span class="tag">طراحی</span><h3>نقشه</h3><div class="price">۲۰ تا ۶۰ هزار <small>تومان</small></div><p>نقشه کوچک: ۲۰ هزار<br>نقشه متوسط: ۴۰ هزار<br>نقشه بزرگ: ۶۰ هزار تومان</p>
+        </article>
+
+        <article class="card">
+          <span class="tag">فهرست و سناریو</span><h3>فتح کشور / جنگ‌ها / سلسله‌ها</h3><div class="price">۲۰ / ۴۵ هزار <small>تومان</small></div><p>نسخه معمولی: ۲۰ هزار تومان<br>نسخه آتشی: ۴۵ هزار تومان</p>
+        </article>
+        <article class="card">
+          <span class="tag">نقش‌آفرینی</span><h3>نقش، جنگ جهانی و سلسله</h3><div class="price">۱۰ هزار <small>تومان / هر بخش</small></div><p>برای هر بخش نقش، جنگ جهانی اول، دوم، سوم یا سلسله.</p>
+        </article>
+        <article class="card">
+          <span class="tag">پکیج اختصاصی</span><h3>پکیج آتشی</h3><div class="price">طبق بودجه شما</div><p>راه‌اندازی کانال گیم متنی مدرن متناسب با بودجه و نیاز شما؛ شامل کانال اطلاعات و اجزای موردنیاز. داشتن کانال از قبل، روند کار را بهتر می‌کند.</p>
+        </article>
+
+        <article class="card wide-card">
+          <h3>درخواست‌های خارج از فهرست</h3>
+          <p>برای خدماتی مثل پنل ممبرگیری، خرید بازدید و سایر درخواست‌های خارج از فهرست نیز می‌توانید پیام بدهید تا امکان انجام و هزینه بررسی شود.</p>
+        </article>
+      </div>
+      <div class="notice">توجه: تعداد جذب بازیکن در پکیج‌های تبلیغاتی مطابق شرایط اعلام‌شده مجموعه است. پیش از پرداخت، جزئیات زمان اجرا و نحوه انجام سفارش را از پشتیبانی بپرسید.</div>
+    </div>
+  </section>
+
+  <section id="membership">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">JOIN DELTA</div><h2>عضویت در مجموعه دلتا</h2><p>با رعایت شرایط زیر، کانال شما در مجموعه ثبت می‌شود.</p></div>
+      <div class="two-col">
+        <div class="card">
+          <h3>شرایط ثبت عضویت</h3>
+          <div class="steps">
+            <div class="step">ادمین فوروارد را با آیدی <bdi dir="ltr">@TheDanilo</bdi> به کانال خود اضافه کنید.</div>
+            <div class="step">متن زیر را در بیوی کانال قرار دهید:</div>
+            <div class="step">هر فورواردی که ارسال می‌کنید، حداقل ۳۰ دقیقه نگه دارید.</div>
+            <div class="step">کانال‌های زیر ۵۰ عضو ثبت نمی‌شوند.</div>
+          </div>
+          <div class="notice">متن بیو: ♛عضو مجموعه بزرگ دلـتـــا♛ [ @Association_Delta ]</div>
+        </div>
+        <div class="card">
+          <h3>مزایای عضویت</h3>
+          <ul>
+            <li>دسترسی رایگان به برخی آیتم‌های فروشگاه طبق شرایط مجموعه.</li>
+            <li>بررسی و پیگیری کانال‌ها توسط تیم دلتا برای کمک به افزایش امنیت.</li>
+            <li>معرفی کانال‌های دارای بیشترین عضو در ابتدای هر هفته.</li>
+            <li>امکان دریافت خرید رایگان از فروشگاه برای سه کانال برتر هر هفته.</li>
+          </ul>
+          <p style="margin-top:14px">هدف دلتا، کمک به رشد و همکاری میان کانال‌های گیم متنی است.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">CONTACT</div><h2>ارتباط و ثبت سفارش</h2><p>برای سفارش یا پیگیری، از راه‌های زیر با مجموعه در ارتباط باشید.</p></div>
+      <div class="contact-grid">
+        <div class="contact"><b>ثبت سفارش در روبیکا</b><span>@theDanilo</span></div>
+        <div class="contact"><b>ثبت سفارش در سروش</b><span>@emir_JR</span></div>
+        <div class="contact"><b>ثبت سفارش در تلگرام</b><span><a href="https://t.me/emir_Jr" target="_blank" rel="noopener">@emir_Jr</a></span></div>
+        <div class="contact"><b>مدیریت اصلی / گزارش خطا</b><span><a href="https://t.me/Admin_Delta" target="_blank" rel="noopener">@Admin_Delta</a></span></div>
+        <div class="contact"><b>کانال رسمی روبیکا</b><span>@Association_Delta</span></div>
+        <div class="contact"><b>کانال رسمی سروش</b><span>@Anjooman_Delta</span></div>
+        <div class="contact"><b>کانال رسمی تلگرام</b><span><a href="https://t.me/Association_Delta" target="_blank" rel="noopener">@Association_Delta</a></span></div>
+      </div>
+      <div class="notice">از تمام انجمن‌ها و مجموعه‌هایی که برای رشد گیم متنی تلاش می‌کنند، سپاسگزاریم. دلتا آماده همکاری و تعامل سازنده است.</div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap"><strong>Δ DELTA ASSOCIATION</strong><br>قدرت، نظم و همکاری در دنیای گیم متنی<br>© تمامی حقوق این وب‌سایت محفوظ است.</div>
+</footer>
+<script>
+  document.querySelectorAll('.links a').forEach(function(link){
+    link.addEventListener('click',function(){document.querySelector('.links').classList.remove('open')})
+  });
+</script>
+</body>
+</html>
